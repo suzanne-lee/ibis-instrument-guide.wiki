@@ -30,7 +30,7 @@ Before creating a pull request, do the following:
 * Ensure data entry, XIN Rules, and other instrument validations are enforced by the instrument
 
 When creating a new instrument/survey, ensure you have the following 3 files included in your pull request:
-1. NDB_BVL_Instrument_{TEST_NAME}.class.inc
+1. NDB_BVL_Instrument_TEST_NAME.class.inc
 2. TEST_NAME_Meta.sql
 3. TEST_NAME.sql
 
