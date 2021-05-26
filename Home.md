@@ -17,7 +17,7 @@ To be able to view some of the links in this wiki, you will need access to the I
 
 ### Get Started!
 
-Create a new git branch based off the up-to-date branch for the IBIS repo. As of May 2021, this is 21.0
+Create a new git branch based off the up-to-date branch for the IBIS repo. Currently, 21.0.
 
 Overview of steps:
 1. Create an instrument/survey ([1](https://github.com/suzanne-lee/ibis-instrument-guide/wiki/Create-an-Instrument-or-Survey))
