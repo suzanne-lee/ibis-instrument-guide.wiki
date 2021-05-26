@@ -29,8 +29,12 @@ Before creating a pull request, do the following:
 * Ensure the instrument loads on the front-end within the proper visit label and cohorts
 * Ensure data entry, XIN Rules, and other instrument validations are enforced by the instrument
 
-Finally, you can create a pull request to the IBIS repository :)
+When creating a new instrument/survey, ensure you have the following 3 files included in your pull request:
+1. NDB_BVL_Instrument_{TEST_NAME}.class.inc
+2. TEST_NAME_Meta.sql
+3. TEST_NAME.sql
 
+Finally, you can create a pull request to the IBIS repository :)
 
 
 
