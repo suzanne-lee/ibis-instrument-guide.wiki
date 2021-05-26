@@ -87,6 +87,6 @@ For surveys, manually add the following two lines to $TEST_NAME$.sql, below the 
 
 5. For surveys: since surveys are created manually on the front-end through the survey module, you do not need to run any additional commands. 
 
-**[NEXT: Testing, Troubleshooting, Finalizing (3)](https://github.com/suzanne-lee/instrument-documentation/wiki/Testing-&-Finalizing)**
+**[NEXT: Testing, Troubleshooting, Finalizing (3)](https://github.com/suzanne-lee/ibis-instrument-guide/wiki/Testing-&-Finalizing)**
 
 
