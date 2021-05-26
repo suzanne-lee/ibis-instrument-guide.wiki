@@ -1,3 +1,5 @@
+**[PREVIOUS: Instrument Insertion (2)](https://github.com/suzanne-lee/ibis-instrument-guide/wiki/Instrument-Insertion)**
+
 # Testing an Instrument
 
 ### Find the instrument 
