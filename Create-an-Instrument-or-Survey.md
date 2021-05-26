@@ -270,7 +270,5 @@ class NDB_BVL_Instrument_TEST_NAME extends NDB_BVL_Instrument
 }
 ```
 
-**[PREVIOUS: Home](https://github.com/suzanne-lee/ibis-instrument-guide/wiki)**
-
 **[NEXT: Insertion (2)](https://github.com/suzanne-lee/ibis-instrument-guide/wiki/Instrument-Insertion)**
 
