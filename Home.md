@@ -2,6 +2,8 @@ Welcome to the IBIS Developer's Instrument & Survey Guide wiki!
 
 You can find the LORIS Developer's Instrument Guide [here](https://github.com/aces/Loris/wiki/Developer%27s-Instrument-Guide).
 
+To be able to view some of the links in this wiki, you will need access to the IBIS repo. 
+
 ## Developer Workflow
 
 ### Before getting started...
