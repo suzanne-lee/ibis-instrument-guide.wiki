@@ -17,4 +17,4 @@ You can find the LORIS Developer's Instrument Guide [here](https://github.com/ac
 
 Create a new git branch based off the up-to-date branch for the IBIS repo. As of May 2021, this is 21.0
 
-**[NEXT: Create an instrument/survey (1)](https://github.com/suzanne-lee/instrument-documentation/wiki/Create-an-Instrument-or-Survey)**
+**[NEXT: Create an instrument/survey (1)](https://github.com/suzanne-lee/ibis-instrument-guide/wiki/Create-an-Instrument-or-Survey)**
