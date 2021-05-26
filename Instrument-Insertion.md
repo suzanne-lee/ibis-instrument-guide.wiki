@@ -1,3 +1,5 @@
+**[PREVIOUS: Create an instrument/survey (1)](https://github.com/suzanne-lee/ibis-instrument-guide/wiki/Create-an-Instrument-or-Survey)**
+
 # Creating and Populating Meta File
 1. In the project/tables_sql folder, create a file called $TEST_NAME$_Meta.sql. This file will be included in your pull request.
 
