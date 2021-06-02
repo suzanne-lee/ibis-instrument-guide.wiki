@@ -21,6 +21,5 @@ If you are adding new columns or changing existing columns, you must include:
     * `tables_sql/yyyy-mm-dd_Redmine_[Ticket Number].sql`
 * The CREATE TABLE file with modifications that reflect the changes  
     * `tables_sql/[TEST_NAME].sql`
- 
 
 If you are making minor changes that do not affect the database, such as fixing typos or changing the header on the front-end, you do not need to include any additional files. 
