@@ -31,3 +31,18 @@ If you are changing existing data in any of the database tables, you must includ
 If you are adding new data to the database, such as adding instruments/surveys to subprojects or visit labels, you must include:
 * An SQL patch with the appropriate INSERT queries
     * `tables_sql/yyyy-mm-dd_Redmine_[Ticket Number].sql`
+
+
+## Deleting an Instrument/Survey
+
+To delete an instrument/survey of a specific candidate/session:
+* Instrument:
+    * DELETE rows from `TEST_NAME` table and `flag` table 
+    * Example: https://github.com/aces/IBIS/pull/1325/files 
+* Survey:
+    * DELETE rows from `TEST_NAME` table, `flag` table, and `participant_accounts` table  
+    * Example: https://github.com/aces/IBIS/pull/1401/files
+
+
+To remove an obsolete instrument/survey that we don't want to use anymore:
+* `UPDATE test_battery SET Active='N' WHERE Test_name = '[TEST_NAME]';`
