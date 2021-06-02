@@ -10,7 +10,7 @@ If you are making a pull request for a new instrument/survey, your PR must inclu
 * The meta file 
     * `tables_sql/[TEST_NAME]_Meta.sql`
 
-## Updates to an Existing Instrument/Survey 
+## Updating an Existing Instrument/Survey 
 
 If you are making a pull request with modifications to an existing instrument/survey, your PR must include:
 * The instrument file 
